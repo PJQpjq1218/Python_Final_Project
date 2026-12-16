@@ -1,0 +1,217 @@
+{
+  "model": {
+    "name": "fine-tuned OpenCLIP ViT-B-32",
+    "parameters": 151277313,
+    "embedding_dim": 512,
+    "vocabulary": 49408,
+    "logit_scale": 100.0
+  },
+  "tokens": {
+    "shape": [
+      10,
+      77
+    ],
+    "dtype": "int64",
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "image_embeddings": {
+    "shape": [
+      10,
+      512
+    ],
+    "dtype": "float32",
+    "max_abs": 3.78582626581192e-07,
+    "mean_abs": 6.014973523704725e-08
+  },
+  "text_embeddings": {
+    "shape": [
+      10,
+      512
+    ],
+    "dtype": "float32",
+    "max_abs": 2.849847078323364e-07,
+    "mean_abs": 4.334369356762124e-08
+  },
+  "loss": 1.2921941561216954e-05,
+  "similarity": {
+    "diagonal_min": 0.7432068586349487,
+    "diagonal_max": 0.8118860721588135,
+    "diagonal_mean": 0.7821885943412781,
+    "off_diagonal_mean": 0.5475196838378906,
+    "off_diagonal_max": 0.67894446849823
+  },
+  "norms": {
+    "image_min": 0.9999999608683595,
+    "image_max": 1.0000000744003281,
+    "text_min": 0.9999999621554401,
+    "text_max": 1.0000000688682318
+  },
+  "timing": {
+    "model_load_seconds": 0.5111929999839049,
+    "image_preprocess_seconds": 0.04396390001056716,
+    "ten_images_seconds": 3.2288476999965496,
+    "ten_texts_seconds": 3.2183588999905623
+  },
+  "cases": [
+    {
+      "case_id": "T2I-01",
+      "direction": "text_to_image",
+      "expected_article_id": "n24_01dd13ff-83c5-58ce-a321-018c6ae986e5",
+      "expected_headline": "For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+      "top1_article_id": "n24_01dd13ff-83c5-58ce-a321-018c6ae986e5",
+      "top1_headline": "For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+      "top1_correct": true,
+      "score": 0.7769128084182739,
+      "second_score": 0.6603349447250366,
+      "margin": 0.1165778636932373,
+      "query_text": "Naomi Watts at home with “Swing,” a 2011 work in graphite and ink on paper by …",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_01dd13ff-83c5-58ce-a321-018c6ae986e5.jpg",
+      "direction_label": "text → image"
+    },
+    {
+      "case_id": "T2I-02",
+      "direction": "text_to_image",
+      "expected_article_id": "n24_0001e992-dc11-5150-88f8-950f63d314c1",
+      "expected_headline": "Celebrating America, Scoop by Frosty Scoop",
+      "top1_article_id": "n24_0001e992-dc11-5150-88f8-950f63d314c1",
+      "top1_headline": "Celebrating America, Scoop by Frosty Scoop",
+      "top1_correct": true,
+      "score": 0.7937790155410767,
+      "second_score": 0.6070176959037781,
+      "margin": 0.18676131963729858,
+      "query_text": "At Island Pops, soursop and rum raisin ice creams are served beneath a sorbet …",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_0001e992-dc11-5150-88f8-950f63d314c1.jpg",
+      "direction_label": "text → image"
+    },
+    {
+      "case_id": "T2I-03",
+      "direction": "text_to_image",
+      "expected_article_id": "n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11",
+      "expected_headline": "Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?",
+      "top1_article_id": "n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11",
+      "top1_headline": "Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?",
+      "top1_correct": true,
+      "score": 0.7799065113067627,
+      "second_score": 0.5833298563957214,
+      "margin": 0.19657665491104126,
+      "query_text": "Mary Todd Lincoln, around 1863. Was Mary Todd Lincoln Driven 'Mad' by a Vitami…",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11.jpg",
+      "direction_label": "text → image"
+    },
+    {
+      "case_id": "T2I-04",
+      "direction": "text_to_image",
+      "expected_article_id": "n24_004e0475-5158-5a31-b045-b22dd52f5fbd",
+      "expected_headline": "Millennial Moms-to-Be Don't Hide the Bump",
+      "top1_article_id": "n24_004e0475-5158-5a31-b045-b22dd52f5fbd",
+      "top1_headline": "Millennial Moms-to-Be Don't Hide the Bump",
+      "top1_correct": true,
+      "score": 0.7432069182395935,
+      "second_score": 0.6370418667793274,
+      "margin": 0.10616505146026611,
+      "query_text": "Hatch, a modern maternity shop on Bleecker Street. Millennial Moms-to-Be Don't…",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_004e0475-5158-5a31-b045-b22dd52f5fbd.jpg",
+      "direction_label": "text → image"
+    },
+    {
+      "case_id": "T2I-05",
+      "direction": "text_to_image",
+      "expected_article_id": "n24_0765c4df-9090-5263-89d6-609b7c035f9d",
+      "expected_headline": "Using the Airbnb Model to Protect the Environment",
+      "top1_article_id": "n24_0765c4df-9090-5263-89d6-609b7c035f9d",
+      "top1_headline": "Using the Airbnb Model to Protect the Environment",
+      "top1_correct": true,
+      "score": 0.7797074913978577,
+      "second_score": 0.5763963460922241,
+      "margin": 0.20331114530563354,
+      "query_text": "Migratory dunlins flying over a field flooded as part of the Nature Conservanc…",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_0765c4df-9090-5263-89d6-609b7c035f9d.jpg",
+      "direction_label": "text → image"
+    },
+    {
+      "case_id": "I2T-01",
+      "direction": "image_to_text",
+      "expected_article_id": "n24_0008f3ae-3f53-53e7-8439-163c0024c186",
+      "expected_headline": "The Athletic Lays Off 8 Percent of Staff",
+      "top1_article_id": "n24_0008f3ae-3f53-53e7-8439-163c0024c186",
+      "top1_headline": "The Athletic Lays Off 8 Percent of Staff",
+      "top1_correct": true,
+      "score": 0.7936141490936279,
+      "second_score": 0.5551795959472656,
+      "margin": 0.2384345531463623,
+      "query_text": "Alex Mather, left, and Adam Hansmann, co-founders of the subscription-based sports news website, The Athletic, pose for a portrait in their headquarters in San Francisco in 2017. The Athletic Lays Off 8 Percent of Staff",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_0008f3ae-3f53-53e7-8439-163c0024c186.jpg",
+      "direction_label": "image → text"
+    },
+    {
+      "case_id": "I2T-02",
+      "direction": "image_to_text",
+      "expected_article_id": "n24_013f8125-c120-525a-89c1-e12d6ae07bc6",
+      "expected_headline": "Weekend Auto Calendar: Pebble, Pebble Everywhere",
+      "top1_article_id": "n24_013f8125-c120-525a-89c1-e12d6ae07bc6",
+      "top1_headline": "Weekend Auto Calendar: Pebble, Pebble Everywhere",
+      "top1_correct": true,
+      "score": 0.7898823618888855,
+      "second_score": 0.6070176959037781,
+      "margin": 0.18286466598510742,
+      "query_text": "According to RM Auctions' presale estimate, this 1948 Tucker 48 could sell for as much as $1.6 million. Weekend Auto Calendar: Pebble, Pebble Everywhere",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_013f8125-c120-525a-89c1-e12d6ae07bc6.jpg",
+      "direction_label": "image → text"
+    },
+    {
+      "case_id": "I2T-03",
+      "direction": "image_to_text",
+      "expected_article_id": "n24_017ea726-ccc3-5ace-840d-11dac408bbea",
+      "expected_headline": "In Chengdu, Finding Peace in Parks and Heat in Cuisine",
+      "top1_article_id": "n24_017ea726-ccc3-5ace-840d-11dac408bbea",
+      "top1_headline": "In Chengdu, Finding Peace in Parks and Heat in Cuisine",
+      "top1_correct": true,
+      "score": 0.8118860125541687,
+      "second_score": 0.5866823196411133,
+      "margin": 0.22520369291305542,
+      "query_text": "A panda relaxing at the Chengdu Research Base of Giant Panda Breeding. In Chengdu, Finding Peace in Parks and Heat in Cuisine",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_017ea726-ccc3-5ace-840d-11dac408bbea.jpg",
+      "direction_label": "image → text"
+    },
+    {
+      "case_id": "I2T-04",
+      "direction": "image_to_text",
+      "expected_article_id": "n24_020d509f-5f3d-5715-8d16-acafa9d4a034",
+      "expected_headline": "Met Museum Plans Michelangelo Exhibition",
+      "top1_article_id": "n24_020d509f-5f3d-5715-8d16-acafa9d4a034",
+      "top1_headline": "Met Museum Plans Michelangelo Exhibition",
+      "top1_correct": true,
+      "score": 0.7778440117835999,
+      "second_score": 0.6239008903503418,
+      "margin": 0.15394312143325806,
+      "query_text": "\"Archers Shooting at a Herm\" is one of the 150 drawings by Michelangelo that will be on display this fall at the Metropolitan Museum of Art. Met Museum Plans Michelangelo Exhibition",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_020d509f-5f3d-5715-8d16-acafa9d4a034.jpg",
+      "direction_label": "image → text"
+    },
+    {
+      "case_id": "I2T-05",
+      "direction": "image_to_text",
+      "expected_article_id": "n24_03abf0c4-9202-55fc-abf2-2e2f3427b322",
+      "expected_headline": "Preserving the Past for Museum Visitors of the Future",
+      "top1_article_id": "n24_03abf0c4-9202-55fc-abf2-2e2f3427b322",
+      "top1_headline": "Preserving the Past for Museum Visitors of the Future",
+      "top1_correct": true,
+      "score": 0.7751467227935791,
+      "second_score": 0.67894446849823,
+      "margin": 0.09620225429534912,
+      "query_text": "A still from a video shows Lydia Vagts, a painting conservator at the Museum of Fine Arts, Boston, with “Houses at Auvers” by van Gogh. Preserving the Past for Museum Visitors of the Future",
+      "image_path": "C:\\Users\\32100\\Documents\\deepseek-harness\\default-workspace\\openclip_final_project\\demo_data\\images\\n24_03abf0c4-9202-55fc-abf2-2e2f3427b322.jpg",
+      "direction_label": "image → text"
+    }
+  ],
+  "passed": 10,
+  "candidate_count": 10,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_count": 24
+  }
+}

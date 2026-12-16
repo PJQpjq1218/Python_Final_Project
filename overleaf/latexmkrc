@@ -1,0 +1,2 @@
+# Compile the Chinese report with XeLaTeX, as required by xeCJK.
+$pdf_mode = 5;
