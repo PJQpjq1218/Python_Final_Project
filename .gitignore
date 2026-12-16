@@ -1,0 +1,22 @@
+# Large course-provided assets (see README)
+openclip.npz
+data.csv
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+results/
+
+# Local LaTeX build output
+overleaf/build/
+overleaf/main_local.*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
